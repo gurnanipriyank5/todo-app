@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium To-Do App</title>
+
+    <!-- Main stylesheet -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font for modern UI -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <main class="todo-wrapper">
+
+        <!-- Header section: Title + task count -->
+        <header class="app-header">
+            <div>
+                <h1 class="title">My Day</h1>
+                <p class="subtitle">Organize your tasks seamlessly</p>
+            </div>
+            <div style="display: flex; gap: 10px; align-items: center;">
+                <div class="task-count-pill" id="taskCount">0 Tasks</div>
+                <button id="themeToggle">🌙</button>
+            </div>
+        </header>
+
+        <!-- Input section: Add new task -->
+        <section class="input-panel">
+            <input type="text" id="taskInput" placeholder="What's on your mind?" autocomplete="off"
+                aria-label="Task input">
+            <button id="addButton" aria-label="Add task">
+                <!-- Plus icon (SVG) -->
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="12" y1="5" x2="12" y2="19"></line>
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                </svg>
+            </button>
+        </section>
+
+        <!-- Task list section -->
+        <section class="tasks-container">
+
+            <!-- Empty state shown when no tasks -->
+            <div id="emptyState" class="empty-state">
+                <div class="empty-icon">✨</div>
+                <p>You're all caught up!</p>
+            </div>
+
+            <!-- Tasks will be dynamically added here -->
+            <ul id="taskList" class="task-list"></ul>
+        </section>
+
+    </main>
+
+    <!-- Main JavaScript file -->
+    <script src="script.js"></script>
+</body>
+
+</html>
